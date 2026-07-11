@@ -2,7 +2,7 @@
 
 > A modern, story-led website template for **owner-operator service businesses** — built by [brettkmoore.com](https://brettkmoore.com).
 
-This is the public agency template behind every client site shipped through Brett K. Moore's website-rebuild practice. Fork it, read the playbook, follow the conventions, and you'll have a Vercel-ready Next.js site that speaks the right voice to the right customer in roughly 30 days.
+This is the public agency template behind every client site shipped through Brett K Moore's website-rebuild practice. Fork it, read the playbook, follow the conventions, and you'll have a Vercel-ready Next.js site that speaks the right voice to the right customer in roughly 30 days.
 
 It's also a portfolio piece. The methodology is open. The patterns compound across clients. New patterns flow back into this template after every shipped engagement.
 
@@ -171,4 +171,4 @@ MIT. See [`LICENSE`](./LICENSE).
 
 ---
 
-*Built by [Brett K. Moore](https://brettkmoore.com).*
+*Built by [Brett K Moore](https://brettkmoore.com).*
